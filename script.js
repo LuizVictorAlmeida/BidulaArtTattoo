@@ -19,12 +19,60 @@ const ARTWORKS = [
     styleValue: "Realismo Preto & Cinza"
   },
   {
-    src: "img/obra-07-retrato-verde.jpg",
-    alt: "Retrato hiper-realista colorido com destaque no olhar esmeralda por Bidula Art",
-    category: "Realismo Colorido",
-    title: "Retrato Hiper-Realista · Olhar Esmeralda",
-    desc: "Transições pictóricas de pele e brilho intenso no olhar, inspiradas na pintura a óleo.",
-    styleValue: "Realismo Colorido / Retrato"
+    src: "img/obra-samurai-costas.jpg",
+    alt: "Fechamento completo de costas com samurai, dragão oriental e templo em preto e cinza",
+    category: "Fechamento de Costas",
+    title: "Samurai, Dragão & Templo Oriental",
+    desc: "Projeto monumental de costas inteiras com profundidade em camadas e leitura narrativa.",
+    styleValue: "Fechamento / Grande Porte"
+  },
+  {
+    src: "img/obra-bruxa-braco.jpg",
+    alt: "Tatuagem dark realism no braço inteiro com figura xamânica, crânio e serpente",
+    category: "Dark Realism",
+    title: "Xamã, Caveira & Serpente",
+    desc: "Fechamento de braço sombrio com textura minuciosa e contraste marcante.",
+    styleValue: "Dark Art / Blackwork"
+  },
+  {
+    src: "img/obra-shiva-parvati.jpg",
+    alt: "Tatuagem realista em preto e cinza de Shiva e Parvati acompanhando a anatomia lateral",
+    category: "Realismo Preto & Cinza",
+    title: "Shiva & Parvati",
+    desc: "Composição lateral desenhada para acompanhar as curvas naturais do corpo com suavidade.",
+    styleValue: "Realismo Preto & Cinza"
+  },
+  {
+    src: "img/obra-dragao-mandala.jpg",
+    alt: "Tatuagem no braço unindo dragão realista em preto e cinza com mandalas geométricas",
+    category: "Realismo + Ornamental",
+    title: "Dragão & Mandala Geométrica",
+    desc: "Fusão autoral entre realismo detalhado de escamas e mandalas simétricas no ombro.",
+    styleValue: "Ornamental / Mandala"
+  },
+  {
+    src: "img/obra-religioso-braco.jpg",
+    alt: "Fechamento de braço realista religioso com Nossa Senhora, pombas e rosto de Cristo",
+    category: "Realismo Sacro",
+    title: "Nossa Senhora, Pombas & Cristo",
+    desc: "Fechamento completo de braço com iluminação dramática e transição contínua.",
+    styleValue: "Fechamento / Grande Porte"
+  },
+  {
+    src: "img/obra-leao-aguia.jpg",
+    alt: "Tatuagem realista no ombro com leão caminhando, águia em voo e paisagem de savana",
+    category: "Realismo Preto & Cinza",
+    title: "Leão & Águia na Savana",
+    desc: "Perspectiva atmosférica e riqueza de textura na pelagem e nas penas.",
+    styleValue: "Realismo Preto & Cinza"
+  },
+  {
+    src: "img/obra-centopeia.jpg",
+    alt: "Tatuagem dark blackwork de centopeia contornando o cotovelo e antebraço",
+    category: "Blackwork & Dark",
+    title: "Centopeia · Fluxo Anatômico",
+    desc: "Desenho orgânico de forte presença que acompanha o movimento do braço.",
+    styleValue: "Dark Art / Blackwork"
   },
   {
     src: "img/tattoo-3.jpg",
@@ -49,30 +97,6 @@ const ARTWORKS = [
     title: "Mandala Geométrica de Precisão",
     desc: "Linhas limpas, simetria radial e degradê em pontilhismo fino.",
     styleValue: "Ornamental / Mandala"
-  },
-  {
-    src: "img/studio-2.jpg",
-    alt: "Parede do estúdio privado Bidula Art com quadros assinados de tatuagens realistas",
-    category: "Estúdio & Acervo Assinado",
-    title: "Quadros Autorais · Caveira, Rosas & Retratos",
-    desc: "Acervo de obras assinadas e insumos profissionais no estúdio privado da Vila Mariana.",
-    styleValue: "Realismo Colorido / Retrato"
-  },
-  {
-    src: "img/studio-1.jpg",
-    alt: "Bancada principal climatizada no estúdio privado Bidula Art",
-    category: "Estúdio Privado",
-    title: "Estação Principal · Vila Mariana",
-    desc: "Ambiente privativo, climatizado e preparado para sessões longas com máximo conforto.",
-    styleValue: "Fechamento / Grande Porte"
-  },
-  {
-    src: "img/studio-3.jpg",
-    alt: "Mezanino privado Bidula Art com telas autorais na parede",
-    category: "Estúdio Privado",
-    title: "Mezanino & Telas Autorais",
-    desc: "Espaço reservado na Rua Santa Cruz, 1022 — atendimento exclusivo com hora marcada.",
-    styleValue: "Projeto Autoral / Cover-up"
   }
 ];
 
